@@ -1,0 +1,16 @@
+{
+    "compilerOptions": {
+        "outDir": "./dist",/* ubicacion de donde se va compilar */
+        "rootDir": "./src",/* carpeta principal de la ubicacion del codigo */
+        "lib": ["ESNext"], /* librerias que se usaran */
+        "target": "ESNext",/* hace referencia a la version */
+        "moduleResolution": "NodeNext",
+        "module": "NodeNext",
+        "strict": false,
+        "sourceMap": true, 
+        "esModuleInterop": true,
+        "declaration": true,
+    },
+    "include": ["src/**/*.ts"] /* buscas en todas la carpetas archivor terminadoe en .ts */
+    
+}
